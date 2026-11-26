@@ -1,6 +1,6 @@
 {
   "name": "@printee-network/safe-fetch",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Download da URL esterni senza fare da sonda per la rete interna: blocco delle reti private, redirect ricontrollati, tetto di dimensione e timeout.",
   "main": "./build/index.js",
   "types": "./build/index.d.ts",

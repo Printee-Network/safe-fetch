@@ -11,8 +11,8 @@
  * Resta aperto il DNS rebinding fra risoluzione e connessione; chiuderlo richiederebbe di
  * connettersi all'IP risolto.
  *
- * **Cosa NON c'è dentro, di proposito:** nessun controllo sul contenuto (tipo di file, immagine o
- * no): spetta a chi scarica, che sa cosa si aspetta.
+ * I controlli sul contenuto (tipo di file, dimensione) spettano a chi scarica, che sa cosa si aspetta.
+ * L'unica eccezione è `scaricaImmagine`, il caso «proxy di un'immagine» che più app ripetevano uguale.
  */
 export {
   DIMENSIONE_MASSIMA,
@@ -23,3 +23,5 @@ export {
   scaricaRisposta,
 } from "./scarica";
 export type { Dipendenze, OpzioniBuffer, OpzioniRisposta } from "./scarica";
+export { DIMENSIONE_MASSIMA_IMMAGINE, scaricaImmagine, TIMEOUT_IMMAGINE_MS } from "./immagini";
+export type { OpzioniImmagine, Rifiuto } from "./immagini";
